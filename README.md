@@ -14,7 +14,7 @@
 
 | खेल | विवरण | सीधा सूत्र |
 | :--- | :--- | :--- |
-| **SHOOT NOBA GAME** | सीधे ब्राउज़र में खेलने हेतु तैयार डिजिटल खेल (आवरण चित्र `./shoot noba game/cover.png` सहित)। | `./shoot noba game/index.html` |
+| **SHOOT NOBA GAME** | सीधे ब्राउज़र में खेलने हेतु तैयार डिजिटल खेल (आवरण चित्र `./shoot noba game/cover.gif` सहित)। | `./shoot noba game/index.html` |
 
 ---
 
